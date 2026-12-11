@@ -95,3 +95,11 @@ document.getElementById("btn-longs").addEventListener("click", function() {
     i = i + 1;
   }
 });
+
+document.getElementById("recherche").addEventListener("input", function() {
+  let texte = document.getElementById("recherche").value.toLowerCase();
+  let resultat = boutique.jeu.filter(function(jeu) {
+    return jeu.nom.toLowerCase().includes(texte);
+  });
+  afficherDansLaPage(resultat);
+});
