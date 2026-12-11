@@ -2,21 +2,21 @@ export const JeuxDeDépart = [
   {
     nom: "GTA 6",
     prix: 30,
-    catégorie: "Action",
+    categorie: "Action",
   },
   {
     nom: "Minecraft",
     prix: 50,
-    catégorie: "Survie",
+    categorie: "Survie",
   },
   {
     nom: "EA FC",
     prix: 60,
-    catégorie: "Sport",
+    categorie: "Sport",
   },
   {
     nom: "Elden Ring",
     prix: 80,
-    catégorie: "RPG",
+    categorie: "RPG",
   },
 ];

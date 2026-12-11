@@ -1,0 +1,27 @@
+body {
+  font-family: Arial, sans-serif;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: #f5f5f5;
+}
+
+h1 {
+  text-align: center;
+}
+
+.carte{
+    background-color: white;
+    padding: 16px ;
+    margin-bottom: 10px;
+}
+
+.carte h3{
+    margin-top: 0px;
+}
+
+.jeu-cher {
+  border: 3px solid red;
+  background-color: gray;
+  font-weight: bold;
+}

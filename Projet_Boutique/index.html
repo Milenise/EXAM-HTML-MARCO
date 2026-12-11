@@ -10,8 +10,9 @@
     <h1>Ma Boutique Gaming</h1>
 
     <form id="form-ajout">
-      <input type="text" id="titre" placeholder="Titre du Jeu" />
+      <input type="text" id="nom" placeholder="Titre du Jeu" />
       <input type="number" id="prix" placeholder="Prix du Jeu (€)" />
+      <div id="categorie"></div>
       <select id="genre">
         <option>Action</option>
         <option>RPG</option>
@@ -20,6 +21,20 @@
       </select>
       <button type="submit">Ajouter</button>
     </form>
+
+    <div class="filtres">
+      <input type="text" id="recherche" placeholder="Rechercher un jeu..." />
+      <select id="filtre-genre">
+        <option>Tous</option>
+        <option>Action</option>
+        <option>RPG</option>
+        <option>Sport</option>
+        <option>Survie</option>
+      </select>
+      <input type="number" id="prix-max" placeholder="Prix max (€)" />
+      <button id="btn-longs">Afficher les jeu chers</button>
+      <button id="btn-reset">Réinitialiser</button>
+    </div>
     <p id="compteur">Nombre de jeux : 0</p>
 
     <div id="liste-jeux"></div>

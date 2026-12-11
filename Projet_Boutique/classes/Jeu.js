@@ -1,10 +1,10 @@
 export class Jeu {
-  constructor(nom, prix, catégorie) {
+  constructor(nom, prix, categorie) {
     this.nom = nom;
     this.prix = prix;
-    this.catégorie = catégorie;
+    this.categorie = categorie;
   }
   afficherJeu() {
-    return this.nom + " - " + this.prix + " € - " + this.catégorie;
+    return this.nom + " - " + this.prix + " € - " + this.categorie;
   }
 }
