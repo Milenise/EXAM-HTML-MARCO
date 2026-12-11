@@ -83,8 +83,7 @@ document
     document.getElementById("categorie").value = "";
   });
 
-
-document.getElementById("btn-longs").addEventListener("click", function() {
+document.getElementById("btn-longs").addEventListener("click", function () {
   let cartes = document.querySelectorAll(".carte");
 
   let i = 0;
@@ -96,29 +95,31 @@ document.getElementById("btn-longs").addEventListener("click", function() {
   }
 });
 
-document.getElementById("recherche").addEventListener("input", function() {
+document.getElementById("recherche").addEventListener("input", function () {
   let texte = document.getElementById("recherche").value.toLowerCase();
-  let resultat = boutique.jeu.filter(function(jeu) {
+  let resultat = boutique.jeu.filter(function (jeu) {
     return jeu.nom.toLowerCase().includes(texte);
   });
   afficherDansLaPage(resultat);
 });
 
-
-document.getElementById("filtre-genre").addEventListener("change", function() {
+document.getElementById("filtre-genre").addEventListener("change", function () {
   let genreChoisi = document.getElementById("filtre-genre").value;
   if (genreChoisi === "Tous") {
     afficherDansLaPage();
     return;
   }
-  let resultat = boutique.jeu.filter(function(jeu) {
+  let resultat = boutique.jeu.filter(function (jeu) {
     return jeu.categorie === genreChoisi;
   });
   afficherDansLaPage(resultat);
 });
 
-document.getElementById("btn-reset").addEventListener("click", function() {
+document.getElementById("btn-reset").addEventListener("click", function () {
   document.getElementById("recherche").value = "";
   document.getElementById("filtre-genre").value = "Tous";
+  document.getElementById("nom").value = "";
+  document.getElementById("prix").value = "";
 
+  afficherDansLaPage();
 });
