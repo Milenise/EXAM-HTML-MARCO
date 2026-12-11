@@ -116,3 +116,7 @@ document.getElementById("filtre-genre").addEventListener("change", function() {
   });
   afficherDansLaPage(resultat);
 });
+
+document.getElementById("btn-reset").addEventListener("click", function() {
+
+});
