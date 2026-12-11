@@ -119,5 +119,6 @@ document.getElementById("filtre-genre").addEventListener("change", function() {
 
 document.getElementById("btn-reset").addEventListener("click", function() {
   document.getElementById("recherche").value = "";
+  document.getElementById("filtre-genre").value = "Tous";
 
 });
