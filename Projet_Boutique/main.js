@@ -103,3 +103,16 @@ document.getElementById("recherche").addEventListener("input", function() {
   });
   afficherDansLaPage(resultat);
 });
+
+
+document.getElementById("filtre-genre").addEventListener("change", function() {
+  let genreChoisi = document.getElementById("filtre-genre").value;
+  if (genreChoisi === "Tous") {
+    afficherDansLaPage();
+    return;
+  }
+  let resultat = boutique.jeu.filter(function(jeu) {
+    return jeu.categorie === genreChoisi;
+  });
+  afficherDansLaPage(resultat);
+});
